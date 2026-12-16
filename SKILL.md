@@ -1,7 +1,8 @@
 
-
-
-
+---
+name: educasena-motion-video
+description: Creates complete EducaSena educational motion graphic videos from a short topic prompt, including research, scripting, storyboarding, animation, audio, and rendering.
+---
 ⸻
 
 name: educasena-motion-video
